@@ -103,3 +103,7 @@
  .art .comparison { grid-template-columns: 1fr 1fr; }
  .comparison .plate:not(.companion) img { height: 190px; }
 }
+
+.art-addendum { margin: 38px 0 18px; border-top: 1px solid var(--line); }
+.art-addendum .addendum-title { font: 500 clamp(21px, 2.3vw, 30px)/1.4 "Songti SC",SimSun,serif; margin: 22px 0 8px; }
+.art-addendum > p { max-width: 76ch; margin: 0 0 18px; color: #d4ced3; }

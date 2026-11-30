@@ -1,0 +1,24 @@
+.story-page header { background: #191924ed; }
+.story-page main { padding-top: 58px; }
+.story-cover { display: grid; align-items: end; min-height: clamp(360px, 48vh, 680px); padding: clamp(36px, 6vw, 84px) max(6vw, calc((100vw - 1190px) / 2)); background: linear-gradient(90deg, #1a1925f5, #1a1925bb 48%, #1a192538), url("media/shore.jpg") center 58% / cover; border-bottom: 1px solid #b99576; }
+.story-cover div { max-width: 36em; }
+.story-cover [lang=en] { margin: 0; color: #e3c6a4; font: italic 22px Georgia, serif; }
+.story-cover h1, .story-text h2 { font-family: "Songti SC", SimSun, serif; font-weight: 500; line-height: 1.25; }
+.story-cover h1 { font-size: clamp(46px, 5vw, 80px); margin: .16em 0 .3em; }
+.story-cover p, .story-text p { line-height: 1.9; }
+.story-chapters { max-width: 1280px; margin: auto; padding: 10px 4% 50px; }
+.story-chapter { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(20px, 5vw, 76px); align-items: center; padding: clamp(28px, 5vw, 64px) 0; border-bottom: 1px solid #4a424d; }
+.story-text h2 { font-size: clamp(27px, 3vw, 42px); margin: 0 0 .4em; }
+.story-text p { margin: .6em 0; color: #e0dbe1; }
+.story-illustration { display: grid; align-items: center; justify-items: center; }
+.story-illustration img { display: block; max-width: 100%; height: auto; }
+.story-illustration.portrait { background: radial-gradient(ellipse at 50% 55%, #51404b, transparent 70%); }
+.portrait img { max-height: clamp(220px, 27vw, 350px); }
+.hull { min-height: 200px; background: radial-gradient(ellipse at 50% 55%, #403d4b, transparent 75%); }
+@media (max-width: 700px) {
+ .story-page main { padding-top: 60px; }
+ .story-cover { padding-inline: 5%; }
+ .story-chapters { padding-inline: 5%; }
+ .story-chapter { grid-template-columns: 1fr; gap: 12px; }
+ .hull { min-height: 110px; }
+}
