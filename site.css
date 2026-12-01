@@ -121,3 +121,33 @@ header nav [aria-disabled="true"] { color: #b9b2bd; }
   body.history main { padding-top: 60px; }
   .journal-page .archive { padding: 24px 5% 48px; }
 }
+
+/* Shared by the page viewport and all nested scrolling panels. */
+@media (forced-colors: none) {
+  :root {
+    --scroll-track: #1d1c28;
+    --scroll-thumb: #b69b79;
+    --scroll-hover: #dfc4a0;
+    --scroll-active: #f1d5a3;
+    scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  }
+
+  @supports selector(::-webkit-scrollbar) {
+    @media (hover: hover) and (pointer: fine) {
+      :root { scrollbar-color: auto; }
+      ::-webkit-scrollbar { width: 12px; height: 12px; }
+      ::-webkit-scrollbar-track,
+      ::-webkit-scrollbar-corner { background: var(--scroll-track); }
+      ::-webkit-scrollbar-thumb {
+        min-height: 30px;
+        min-width: 30px;
+        background: var(--scroll-thumb);
+        border: 3px solid var(--scroll-track);
+        border-radius: 5px;
+      }
+      ::-webkit-scrollbar-thumb:hover { background: var(--scroll-hover); }
+      ::-webkit-scrollbar-thumb:active { background: var(--scroll-active); }
+      ::-webkit-scrollbar-button { display: none; }
+    }
+  }
+}
