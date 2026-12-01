@@ -2010,6 +2010,10 @@ const notes = [
       {
         "image": "journal-nov30/silver-overlay.webp",
         "caption": "红发与银发的同姿对照，用来查角色换图后身体在哪里产生偏移。"
+      },
+      {
+        "image": "concept-nov30/silver-gait.webp",
+        "caption": "银发白甲站走对照，按换步相位看髋、膝与脚的关系。"
       }
     ]
   },
@@ -2032,6 +2036,10 @@ const notes = [
       {
         "image": "journal-nov30/purple-chest.webp",
         "caption": "以原胸和腰胯素材重新检查挂接。"
+      },
+      {
+        "image": "concept-nov30/twin-stand.webp",
+        "caption": "以鞋底和可见身高对齐，比较两版姿态里的头发前后层与靴口。"
       }
     ]
   },
@@ -2232,6 +2240,10 @@ const notes = [
       {
         "image": "journal-nov30/boots-walk.webp",
         "caption": "同倍率看三名角色走动换脚时的鞋身与接地。"
+      },
+      {
+        "image": "concept-nov30/boots.webp",
+        "caption": "三人同倍率双靴检查，比较校正后的可见鞋长和接地。"
       }
     ]
   },
